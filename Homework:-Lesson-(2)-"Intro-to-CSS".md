@@ -12,4 +12,4 @@ Verwendet die CSS-Properties, die in den Coding-Examples vorkommen.
 - Transition-Effekt.
 - Wenn ihr noch weitere Ideen für das Styling bin ich sehr gespannt darauf
 
-> Folder: 
+> Folder: Homework-02
