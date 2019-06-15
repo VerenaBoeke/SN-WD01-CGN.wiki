@@ -5,4 +5,4 @@
 ### 3. _Coding_:
 *Homework 1.1: Fakebook (Use sample exercise_00100_my_fakebook)*
 
-> Folder: Homework 01
+> Folder: Homework-01
