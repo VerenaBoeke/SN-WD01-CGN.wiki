@@ -1,4 +1,4 @@
-Smartninja Homework:
+Homework:
 
 * [Homework: Lesson (1) "HTML and the Web"](https://github.com/VerenaBoeke/SN-WD01-CGN/wiki/Homework:-Lesson-(1)-%22HTML-and-the-Web%22)
 
