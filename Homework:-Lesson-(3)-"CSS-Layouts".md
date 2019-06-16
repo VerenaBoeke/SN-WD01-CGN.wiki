@@ -7,9 +7,9 @@
 *Bonus Homework 3.3: CSS-Layout für Website realisieren*
 
 Beachtet dabei folgende Punkte:
-a) *Optimierte CSS-Dateistruktur* (HTML-Tags | CSS-Klassen | CSS-IDs)
-b) *Optimierte Ordnerstruktur* (Ordner für Bilder und CSS-Dateien)
-c) *Klare Trennung von Struktur (HTML) und Styling (CSS)*
-d) *Sprechende Namen* von CSS-KLassen und CSS-IDs
+1. *Optimierte CSS-Dateistruktur* (HTML-Tags | CSS-Klassen | CSS-IDs)
+1. *Optimierte Ordnerstruktur* (Ordner für Bilder und CSS-Dateien)
+1. *Klare Trennung von Struktur (HTML) und Styling (CSS)*
+1. *Sprechende Namen* von CSS-KLassen und CSS-IDs
 
 > Folder: Homework-03
