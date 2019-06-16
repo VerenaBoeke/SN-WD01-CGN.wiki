@@ -13,5 +13,3 @@ Beachtet dabei folgende Punkte:
 1. *Optimierte Ordnerstruktur* (Ordner für Bilder und CSS-Dateien)
 1. *Klare Trennung von Struktur (HTML) und Styling (CSS)*
 1. *Sprechende Namen* von CSS-KLassen und CSS-IDs
-
-> Folder: Homework-03
