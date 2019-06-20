@@ -5,5 +5,5 @@
 *Curriculum - 5 Bootstrap (Fokus auf Bootstrap und Responsive Design)*
 
 3. _Coding_:
-*Realisierung und Optimierung des CSS-Layouts*
-*Download Bootstrap*
+* 3.1. Realisierung und Optimierung des CSS-Layouts*
+* 3.2. Download Bootstrap*
