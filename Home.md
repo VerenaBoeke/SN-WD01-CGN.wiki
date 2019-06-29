@@ -8,6 +8,6 @@ Homework:
 
 * [Homework: Lesson (4) "HTML und CSS Recap"](https://github.com/VerenaBoeke/SN-WD01-CGN/wiki/Homework:-Lesson-(4)-%22HTML-und-CSS-Recap%22)
 
-* [Homework: Lesson (5) "Bootstrap"] (https://github.com/VerenaBoeke/SN-WD01-CGN/wiki/Homework----Lesson-(5)-%22CSS-Layouts%22)
+* [Homework: Lesson (5) "Bootstrap"](https://github.com/VerenaBoeke/SN-WD01-CGN/wiki/Homework----Lesson-(5)-%22CSS-Layouts%22)
 
-* [Homework: Lesson (6) "Recap Lesson"] ()
+* Homework: Lesson (6) "Recap Lesson"
